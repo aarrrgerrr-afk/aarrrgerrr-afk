@@ -26,6 +26,7 @@
 ### 🔭 Currently Working On
 
 - 🕵️ Deep-diving into Windows kernel-mode anti-cheat internals
+- 🎮 Reverse engineering **XMPP** and **HTTP** protocols for **Fortnite, Rocket League, and Roblox**
 - 🧪 Building a private research toolkit for vulnerability discovery
 - 📚 Sharpening my **TypeScript** + full-stack tooling
 
