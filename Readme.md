@@ -64,19 +64,26 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aarrrgerrr-afk&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" alt="Stats" />
+  <!-- Stats Card -->
+  <img src="https://github-readme-stats.shion.dev/api?username=aarrrgerrr-afk&show_icons=true&theme=radical&hide_border=true&count_private=true" height="165" alt="Stats" />
+  
+  <!-- Streak Card -->
   <img src="https://streak-stats.demolab.com/?user=aarrrgerrr-afk&theme=radical&hide_border=true" height="165" alt="Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarrrgerrr-afk&layout=compact&theme=radical&hide_border=true" height="165" alt="Top Languages" />
+  
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=aarrrgerrr-afk&layout=compact&theme=radical&hide_border=true" height="165" alt="Top Languages" />
 </div>
 
+<!-- Trophies -->
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aarrrgerrr-afk&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+  <img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=aarrrgerrr-afk&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
 </div>
 
 ### 📈 Activity Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aarrrgerrr-afk&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <!-- Activity Graph -->
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aarrrgerrr-afk&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </div>
 
 ---
